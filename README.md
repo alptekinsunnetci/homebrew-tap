@@ -7,6 +7,11 @@ Homebrew tap for installing:
 | [netplotter](https://github.com/alptekinsunnetci/netplotter) | Formula | netplotter |
 | [macSFTPClient](https://github.com/alptekinsunnetci/macSFTPClient) | Cask | Native macOS SFTP, FTP and FTPS client |
 
+> **Homebrew 7 and later** loads packages from third-party taps only after they are trusted. If `brew install` answers "Refusing to load … from untrusted tap", trust this tap once and run the command again:
+> ```bash
+> brew trust alptekinsunnetci/tap
+> ```
+
 ## Installing netplotter
 
 To install netplotter, run:
@@ -19,11 +24,10 @@ brew install netplotter
 
 macSFTPClient is a macOS app (macOS 13 Ventura or later, Apple silicon and Intel), so it is installed as a cask:
 ```bash
-brew tap alptekinsunnetci/tap
-brew install --cask macsftpclient
+brew install --cask alptekinsunnetci/tap/macsftpclient
 ```
 
-Or in one step: `brew install --cask alptekinsunnetci/tap/macsftpclient`
+The full name taps this repository and trusts the cask, so no separate `brew tap` or `brew trust` is needed. Once the tap is trusted, `brew install --cask macsftpclient` works as well.
 
 The app is not notarized by Apple; the cask removes the quarantine flag after installing, so it opens without a Gatekeeper warning. To update or remove it:
 ```bash
