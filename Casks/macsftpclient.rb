@@ -1,6 +1,6 @@
 cask "macsftpclient" do
-  version "1.0.0"
-  sha256 "9d0befeb29f02bd94b16b2111282dd9e494fae6f165fbe3807d311e1084b26b2"
+  version "1.0.1"
+  sha256 "6bc4af79143c734c12303d8591051fa93f176110e08b9f00ef255576f173a8ff"
 
   url "https://github.com/alptekinsunnetci/macSFTPClient/releases/download/v#{version}/macSFTPClient-#{version}.dmg"
   name "macSFTPClient"
