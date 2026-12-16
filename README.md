@@ -5,7 +5,7 @@ Homebrew tap for installing:
 | Package | Type | Description |
 | --- | --- | --- |
 | [netplotter](https://github.com/alptekinsunnetci/netplotter) | Formula | netplotter |
-| [macSFTPClient](https://github.com/alptekinsunnetci/macSFTPClient) | Cask | Native macOS SFTP, FTP and FTPS client |
+| [macSFTPClient](https://github.com/alptekinsunnetci/macSFTPClient) | Cask | Native macOS SFTP, FTP and FTPS client with an SSH terminal |
 
 > **Homebrew 7 and later** loads packages from third-party taps only after they are trusted. If `brew install` answers "Refusing to load … from untrusted tap", trust this tap once and run the command again:
 > ```bash

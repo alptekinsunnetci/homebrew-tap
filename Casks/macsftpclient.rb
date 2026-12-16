@@ -1,10 +1,10 @@
 cask "macsftpclient" do
-  version "1.0.1"
-  sha256 "6bc4af79143c734c12303d8591051fa93f176110e08b9f00ef255576f173a8ff"
+  version "1.1.0"
+  sha256 "7e53d41b597f4b738a4069bb6fb4dfcadb5cfcaa6033c8474e248e5f6a0306dc"
 
   url "https://github.com/alptekinsunnetci/macSFTPClient/releases/download/v#{version}/macSFTPClient-#{version}.dmg"
   name "macSFTPClient"
-  desc "SFTP, FTP and FTPS client with transfer queue, remote editor and folder sync"
+  desc "SFTP, FTP and FTPS client with SSH terminal, remote editor and folder sync"
   homepage "https://github.com/alptekinsunnetci/macSFTPClient"
 
   livecheck do
