@@ -1,6 +1,6 @@
 cask "portolan" do
-  version "1.2.0"
-  sha256 "105d8214284679b6f827cd596db94f5b44fc1853296bdd9ce1e647a94ef40987"
+  version "1.3.0"
+  sha256 "899c9d51e8084525f5c61574d25b8305b63abef31b8f2f33928ed9d54ee9f0d0"
 
   url "https://github.com/alptekinsunnetci/Portolan/releases/download/v#{version}/Portolan-#{version}.dmg"
   name "Portolan"
